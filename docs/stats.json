@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "source": "PostHog Cloud EU — installs that opted into telemetry (cork-ai telemetry on); latest daily snapshot per install",
   "installs_with_snapshot": 9,
   "installs_ever_seen": 9,
   "active_installs_30d": 8,
   "countries": 1,
   "github_downloads": 105,
-  "tokens_saved": 6433969,
-  "net_usd_saved": 7.43,
-  "gross_usd_saved": 31.23,
-  "sessions": 220,
-  "reads_outlined": 1064,
+  "tokens_saved": 6529702,
+  "net_usd_saved": 7.92,
+  "gross_usd_saved": 32.4,
+  "sessions": 234,
+  "reads_outlined": 1090,
   "avg_saved_pct": 77.9,
   "median_amplification": 16.6,
-  "avg_reread_rate_pct": 16.3,
-  "avg_saving_at_200k_pct": 14.8
+  "avg_reread_rate_pct": 16,
+  "avg_saving_at_200k_pct": 14.7
 }
